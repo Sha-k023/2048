@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>2048</title>
+<meta name="claude:search" content="定番のスライドパズル「2048」。画面のどこをスワイプしても操作でき。同じ数字を合体させて2048を目指します。スコアとベストスコアを表示。">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;800&display=swap">
+</head>
+<body>
+<main>
+  <header>
+    <h1>2048</h1>
+    <div class="scores">
+      <div class="score" id="scoreBox"><small>スコア</small><b id="score">0</b></div>
+      <div class="score"><small>ベスト</small><b id="best">0</b></div>
+    </div>
+  </header>
+  <div class="controls"><button id="restart">新しいゲーム</button></div>
+  <div id="board" aria-label="ゲーム盤">
+    <div id="msg"><span id="msgText"></span><div><button id="keep">続ける</button><button id="again" class="sub">もう一度</button></div></div>
+  </div>
+  <p class="hint">画面のどこでもスワイプ／矢印キー・WASD</p>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
